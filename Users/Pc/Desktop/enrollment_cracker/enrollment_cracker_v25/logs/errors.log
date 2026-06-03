@@ -1,0 +1,76 @@
+2026-02-15 13:33:16,035 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:20,296 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:20,296 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:33:20,653 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:33:26,226 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:30,595 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:30,674 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:33:36,411 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:40,681 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:40,695 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:33:46,634 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:50,712 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:33:50,872 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:33:56,815 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:00,769 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:34:01,098 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:06,999 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:10,807 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:34:11,234 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:17,322 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:17,322 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:34:20,880 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:34:21,537 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:27,519 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:31,031 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:34:37,838 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x5)
+2026-02-15 13:34:41,072 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:34:51,135 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:01,663 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:35:01,663 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:08,745 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x3)
+2026-02-15 13:35:11,705 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:21,751 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:27,711 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x3)
+2026-02-15 13:35:31,794 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:41,820 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:35:51,867 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:01,063 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:01,878 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:09,617 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x3)
+2026-02-15 13:36:11,893 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:20,367 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x2)
+2026-02-15 13:36:21,899 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:30,443 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x12)
+2026-02-15 13:36:31,921 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:35,576 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x2)
+2026-02-15 13:36:40,550 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x33)
+2026-02-15 13:36:40,550 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:36:45,371 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:36:45,371 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:45,732 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x16)
+2026-02-15 13:36:50,671 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x47)
+2026-02-15 13:36:50,671 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:36:55,419 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:36:55,947 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x21)
+2026-02-15 13:36:55,948 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed' (x2)
+2026-02-15 13:37:00,865 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x51)
+2026-02-15 13:37:05,427 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:37:05,995 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x30)
+2026-02-15 13:37:05,995 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed' (x3)
+2026-02-15 13:37:10,993 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x45)
+2026-02-15 13:37:15,430 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:37:16,458 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x43)
+2026-02-15 13:37:16,458 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:37:21,172 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x30)
+2026-02-15 13:37:21,172 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed' (x3)
+2026-02-15 13:37:25,435 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:37:26,556 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x62)
+2026-02-15 13:37:31,330 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x14)
+2026-02-15 13:37:35,441 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:37:36,673 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x71)
+2026-02-15 13:37:36,673 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'
+2026-02-15 13:37:41,494 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x6)
+2026-02-15 13:37:45,447 | ERROR | [API_Request] NetworkError | ConnectTimeout: 
+2026-02-15 13:37:46,729 | ERROR | [API_Request] NetworkError | ConnectTimeout:  (x46)
+2026-02-15 13:37:46,729 | ERROR | [API_Request] NetworkError | TypeError: notify_hit() missing 2 required positional arguments: 'combinations' and 'elapsed'

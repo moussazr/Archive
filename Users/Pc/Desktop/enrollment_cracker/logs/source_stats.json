@@ -1,0 +1,1874 @@
+{
+    "https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all&ssl=all&anonymity=all",
+        "total_fetched": 578,
+        "total_working": 0,
+        "total_dead": 582,
+        "banned_until": 1770890654.6347666,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://www.proxy-list.download/api/v1/get?type=http": {
+        "url": "https://www.proxy-list.download/api/v1/get?type=http",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://www.proxy-list.download/api/v1/get?type=https": {
+        "url": "https://www.proxy-list.download/api/v1/get?type=https",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://spys.me/proxy.txt": {
+        "url": "https://spys.me/proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+        "total_fetched": 2209,
+        "total_working": 0,
+        "total_dead": 2218,
+        "banned_until": 1770890654.6190114,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Monosearch/Proxy-List/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/Monosearch/Proxy-List/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mmpx12/proxy-list/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/http.txt",
+        "total_fetched": 22,
+        "total_working": 0,
+        "total_dead": 22,
+        "banned_until": 1770896089.4065406,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt": {
+        "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/http/data.txt",
+        "total_fetched": 55,
+        "total_working": 0,
+        "total_dead": 55,
+        "banned_until": 1770890654.8078303,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt",
+        "total_fetched": 76492,
+        "total_working": 8,
+        "total_dead": 76831,
+        "banned_until": 1770890654.9074118,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/prxchk/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/prxchk/proxy-list/main/http.txt",
+        "total_fetched": 13,
+        "total_working": 0,
+        "total_dead": 13,
+        "banned_until": 1770890654.8494728,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/saisuiu/Lionkings-Http-Proxys-Proxies/main/cnfree.txt": {
+        "url": "https://raw.githubusercontent.com/saisuiu/Lionkings-Http-Proxys-Proxies/main/cnfree.txt",
+        "total_fetched": 148,
+        "total_working": 0,
+        "total_dead": 148,
+        "banned_until": 1770890654.8781033,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt": {
+        "url": "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/http_proxies.txt",
+        "total_fetched": 894,
+        "total_working": 0,
+        "total_dead": 899,
+        "banned_until": 1770890654.8640883,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/http/http.txt": {
+        "url": "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/http/http.txt",
+        "total_fetched": 2070,
+        "total_working": 0,
+        "total_dead": 2088,
+        "banned_until": 1770896089.3267972,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt": {
+        "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt",
+        "total_fetched": 52,
+        "total_working": 0,
+        "total_dead": 54,
+        "banned_until": 1770890654.6931534,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt": {
+        "url": "https://raw.githubusercontent.com/clarketm/proxy-list/master/proxy-list-raw.txt",
+        "total_fetched": 400,
+        "total_working": 0,
+        "total_dead": 403,
+        "banned_until": 1770890654.6493225,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/sunny9577/proxy-scraper/master/proxies.txt": {
+        "url": "https://raw.githubusercontent.com/sunny9577/proxy-scraper/master/proxies.txt",
+        "total_fetched": 1629,
+        "total_working": 0,
+        "total_dead": 1639,
+        "banned_until": 1770896089.2813473,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/http.txt",
+        "total_fetched": 417,
+        "total_working": 0,
+        "total_dead": 419,
+        "banned_until": 1770890654.7632668,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hendrikbgr/Free-Proxy-Repo/master/proxy_list.txt": {
+        "url": "https://raw.githubusercontent.com/hendrikbgr/Free-Proxy-Repo/master/proxy_list.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/almroot/proxylist/master/list.txt": {
+        "url": "https://raw.githubusercontent.com/almroot/proxylist/master/list.txt",
+        "total_fetched": 381,
+        "total_working": 0,
+        "total_dead": 383,
+        "banned_until": 1770890654.7930472,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/aslisk/proxyhttps/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/aslisk/proxyhttps/main/https.txt",
+        "total_fetched": 2404,
+        "total_working": 0,
+        "total_dead": 2413,
+        "banned_until": 1770890654.8928013,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxy4parsing/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/proxy4parsing/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 18882,
+        "banned_until": 1770890654.6727293,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 4,
+        "total_dead": 4922,
+        "banned_until": 1770890654.7358198,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Volodichev/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/Volodichev/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ObcbO/getproxy/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/ObcbO/getproxy/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/casals-ar/proxy-list/main/http": {
+        "url": "https://raw.githubusercontent.com/casals-ar/proxy-list/main/http",
+        "total_fetched": 21808,
+        "total_working": 0,
+        "total_dead": 21932,
+        "banned_until": 1770890654.9356554,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/FLAVIOSAMUELVN/Proxy-List/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/FLAVIOSAMUELVN/Proxy-List/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/http.txt",
+        "total_fetched": 40,
+        "total_working": 0,
+        "total_dead": 40,
+        "banned_until": 1770890654.7172263,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/https.txt",
+        "total_fetched": 13,
+        "total_working": 0,
+        "total_dead": 13,
+        "banned_until": 1770896089.3432379,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-http.txt": {
+        "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-http.txt",
+        "total_fetched": 1801,
+        "total_working": 0,
+        "total_dead": 1815,
+        "banned_until": 1770896089.311983,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-https.txt": {
+        "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-https.txt",
+        "total_fetched": 731,
+        "total_working": 0,
+        "total_dead": 734,
+        "banned_until": 1770890654.824117,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mertguvencli/http-proxy-list/main/proxy-list/data.txt": {
+        "url": "https://raw.githubusercontent.com/mertguvencli/http-proxy-list/main/proxy-list/data.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/saschazesiger/Free-Proxies/master/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/saschazesiger/Free-Proxies/master/proxies/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/HyperBeats/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/HyperBeats/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 1,
+        "total_dead": 168,
+        "banned_until": 1770890654.9216468,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/casals-ar/proxy-list/main/https": {
+        "url": "https://raw.githubusercontent.com/casals-ar/proxy-list/main/https",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/http.txt",
+        "total_fetched": 223,
+        "total_working": 0,
+        "total_dead": 225,
+        "banned_until": 1770896089.2964058,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/https.txt",
+        "total_fetched": 11,
+        "total_working": 0,
+        "total_dead": 11,
+        "banned_until": 1770890654.7778392,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/DZ.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/DZ.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/FR.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/FR.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/TN.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/TN.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/MA.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/MA.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/ES.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/country/ES.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 401,
+        "banned_until": 1770896089.3613865,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 16,
+        "banned_until": 1770899831.5153062,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/https.txt": {
+        "url": "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 22,
+        "banned_until": 1770890654.9983003,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/http.txt",
+        "total_fetched": 167,
+        "total_working": 0,
+        "total_dead": 168,
+        "banned_until": 1770890655.0700672,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/https.txt": {
+        "url": "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/https.txt",
+        "total_fetched": 14,
+        "total_working": 0,
+        "total_dead": 14,
+        "banned_until": 1770890655.0418217,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/https/https.txt": {
+        "url": "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/https/https.txt",
+        "total_fetched": 15,
+        "total_working": 0,
+        "total_dead": 15,
+        "banned_until": 1770890654.9651694,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/andigwandi/free-proxy/main/proxy_list.txt": {
+        "url": "https://raw.githubusercontent.com/andigwandi/free-proxy/main/proxy_list.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 104,
+        "banned_until": 1770890655.0130794,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 33,
+        "banned_until": 1770899831.5454066,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies_anonymous/http.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies_anonymous/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/EternityAirConfig/http.txt": {
+        "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/EternityAirConfig/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/PawDro/Proxy-List/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/PawDro/Proxy-List/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/PawDro/Proxy-List/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/PawDro/Proxy-List/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/http.txt": {
+        "url": "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/https.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/im-razvan/proxy_list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/im-razvan/proxy_list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 86,
+        "banned_until": 1770890655.0275247,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/im-razvan/proxy_list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/im-razvan/proxy_list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ObcbO/getproxy/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/ObcbO/getproxy/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rx443/proxy-list/main/online/http.txt": {
+        "url": "https://raw.githubusercontent.com/rx443/proxy-list/main/online/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rx443/proxy-list/main/online/https.txt": {
+        "url": "https://raw.githubusercontent.com/rx443/proxy-list/main/online/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/saisuiu/Lionkings-Http-Proxys-Proxies/main/free.txt": {
+        "url": "https://raw.githubusercontent.com/saisuiu/Lionkings-Http-Proxys-Proxies/main/free.txt",
+        "total_fetched": 216,
+        "total_working": 0,
+        "total_dead": 217,
+        "banned_until": 1770890654.9837923,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/http.txt": {
+        "url": "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/http.txt": {
+        "url": "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/https.txt": {
+        "url": "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/yuceltoluyag/GoodProxy/main/raw.txt": {
+        "url": "https://raw.githubusercontent.com/yuceltoluyag/GoodProxy/main/raw.txt",
+        "total_fetched": 18072,
+        "total_working": 0,
+        "total_dead": 18209,
+        "banned_until": 1770896089.4220288,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/NotUnko/autoproxies/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/NotUnko/autoproxies/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt",
+        "total_fetched": 14663,
+        "total_working": 0,
+        "total_dead": 14744,
+        "banned_until": 1770890655.0562668,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt",
+        "total_fetched": 3112,
+        "total_working": 0,
+        "total_dead": 3126,
+        "banned_until": 1770890654.9497235,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ProxyScraper/ProxyScraper/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/ProxyScraper/ProxyScraper/main/http.txt",
+        "total_fetched": 762,
+        "total_working": 0,
+        "total_dead": 769,
+        "banned_until": 1770896089.3763878,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/MrMarble/proxy-list/main/all.txt": {
+        "url": "https://raw.githubusercontent.com/MrMarble/proxy-list/main/all.txt",
+        "total_fetched": 53,
+        "total_working": 0,
+        "total_dead": 53,
+        "banned_until": 1770890655.1267896,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Https.txt": {
+        "url": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Https.txt",
+        "total_fetched": 160,
+        "total_working": 0,
+        "total_dead": 160,
+        "banned_until": 1770890655.1586704,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/a]eladawy/proxy-list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/a]eladawy/proxy-list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/TuanMinPay/live-proxy/master/https.txt": {
+        "url": "https://raw.githubusercontent.com/TuanMinPay/live-proxy/master/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/User-R3X/proxy-list/main/online/http.txt": {
+        "url": "https://raw.githubusercontent.com/User-R3X/proxy-list/main/online/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/User-R3X/proxy-list/main/online/https.txt": {
+        "url": "https://raw.githubusercontent.com/User-R3X/proxy-list/main/online/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Flavnory1/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/Flavnory1/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/HTTP.txt": {
+        "url": "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/HTTP.txt",
+        "total_fetched": 2892,
+        "total_working": 0,
+        "total_dead": 2909,
+        "banned_until": 1770890655.1411786,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/FLAVOR-4/proxy-list/main/HTTP.txt": {
+        "url": "https://raw.githubusercontent.com/FLAVOR-4/proxy-list/main/HTTP.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/sunny9577/proxy-scraper/master/generated/http_proxies.txt": {
+        "url": "https://raw.githubusercontent.com/sunny9577/proxy-scraper/master/generated/http_proxies.txt",
+        "total_fetched": 1131,
+        "total_working": 63,
+        "total_dead": 1259,
+        "banned_until": 1770899831.4648004,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt": {
+        "url": "https://raw.githubusercontent.com/hookzof/socks5_list/master/proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 28,
+        "banned_until": 1770899831.53339,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-http.txt": {
+        "url": "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-http.txt",
+        "total_fetched": 896,
+        "total_working": 0,
+        "total_dead": 902,
+        "banned_until": 1770890655.0830922,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=5000&country=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=5000&country=all",
+        "total_fetched": 53,
+        "total_working": 0,
+        "total_dead": 62,
+        "banned_until": 1770896089.4679995,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=yes": {
+        "url": "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=http&timeout=10000&country=all&ssl=yes",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://api.openproxylist.xyz/http.txt": {
+        "url": "https://api.openproxylist.xyz/http.txt",
+        "total_fetched": 14,
+        "total_working": 0,
+        "total_dead": 15,
+        "banned_until": 1770890655.370204,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps": {
+        "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps",
+        "total_fetched": 14,
+        "total_working": 0,
+        "total_dead": 14,
+        "banned_until": 1770890655.2855778,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://proxylist.geonode.com/api/proxy-list?limit=500&page=2&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps": {
+        "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=2&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://proxylist.geonode.com/api/proxy-list?limit=500&page=3&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps": {
+        "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=3&sort_by=lastChecked&sort_type=desc&protocols=http%2Chttps",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://multiproxy.org/txt_all/proxy.txt": {
+        "url": "https://multiproxy.org/txt_all/proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/global/http_len.txt": {
+        "url": "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/http/global/http_len.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/https/global/https_len.txt": {
+        "url": "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/https/global/https_len.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Flavnory1/proxy-list/main/https.txt": {
+        "url": "https://raw.githubusercontent.com/Flavnory1/proxy-list/main/https.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/calidog/certstream-proxy/main/http.txt": {
+        "url": "https://raw.githubusercontent.com/calidog/certstream-proxy/main/http.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/http_proxy.txt": {
+        "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/http_proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/https_proxy.txt": {
+        "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/https_proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks4&timeout=10000&country=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks4&timeout=10000&country=all",
+        "total_fetched": 11,
+        "total_working": 0,
+        "total_dead": 11,
+        "banned_until": 1770890655.3219268,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://www.proxy-list.download/api/v1/get?type=socks4": {
+        "url": "https://www.proxy-list.download/api/v1/get?type=socks4",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt",
+        "total_fetched": 11,
+        "total_working": 0,
+        "total_dead": 11,
+        "banned_until": 1770890655.1882648,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
+        "total_fetched": 12,
+        "total_working": 0,
+        "total_dead": 14,
+        "banned_until": 1770899831.5056214,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks4.txt",
+        "total_fetched": 531,
+        "total_working": 0,
+        "total_dead": 533,
+        "banned_until": 1770896089.3915606,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/prxchk/proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/prxchk/proxy-list/main/socks4.txt",
+        "total_fetched": 29,
+        "total_working": 0,
+        "total_dead": 39,
+        "banned_until": 1770896089.4529128,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt": {
+        "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt",
+        "total_fetched": 92,
+        "total_working": 0,
+        "total_dead": 99,
+        "banned_until": 1770896089.437934,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/socks4.txt",
+        "total_fetched": 220,
+        "total_working": 0,
+        "total_dead": 220,
+        "banned_until": 1770890655.111895,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks4.txt",
+        "total_fetched": 335,
+        "total_working": 0,
+        "total_dead": 335,
+        "banned_until": 1770890655.097232,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Volodichev/proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/Volodichev/proxy-list/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ObcbO/getproxy/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/ObcbO/getproxy/master/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/casals-ar/proxy-list/main/socks4": {
+        "url": "https://raw.githubusercontent.com/casals-ar/proxy-list/main/socks4",
+        "total_fetched": 194,
+        "total_working": 0,
+        "total_dead": 194,
+        "banned_until": 1770890655.1735358,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks4.txt",
+        "total_fetched": 661,
+        "total_working": 0,
+        "total_dead": 796,
+        "banned_until": 1770899831.4925053,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks4.txt": {
+        "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks4.txt",
+        "total_fetched": 1244,
+        "total_working": 0,
+        "total_dead": 1248,
+        "banned_until": 1770896089.5023608,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/saschazesiger/Free-Proxies/master/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/saschazesiger/Free-Proxies/master/proxies/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/HyperBeats/proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/HyperBeats/proxy-list/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt",
+        "total_fetched": 16464,
+        "total_working": 0,
+        "total_dead": 16557,
+        "banned_until": 1770890655.3992357,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/im-razvan/proxy_list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/im-razvan/proxy_list/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/socks4.txt",
+        "total_fetched": 38,
+        "total_working": 0,
+        "total_dead": 39,
+        "banned_until": 1770896089.5328014,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks4.txt",
+        "total_fetched": 11,
+        "total_working": 0,
+        "total_dead": 11,
+        "banned_until": 1770890655.3847613,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks4.txt",
+        "total_fetched": 136,
+        "total_working": 0,
+        "total_dead": 142,
+        "banned_until": 1770896089.4866476,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/SOCKS4.txt": {
+        "url": "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/SOCKS4.txt",
+        "total_fetched": 348,
+        "total_working": 0,
+        "total_dead": 349,
+        "banned_until": 1770890655.202625,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/NotUnko/autoproxies/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/NotUnko/autoproxies/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-socks4.txt": {
+        "url": "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/socks4/global/socks4_len.txt": {
+        "url": "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/socks4/global/socks4_len.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks4_proxy.txt": {
+        "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks4_proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/socks4.txt": {
+        "url": "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/socks4.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks4&timeout=5000&country=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks4&timeout=5000&country=all",
+        "total_fetched": 15,
+        "total_working": 0,
+        "total_dead": 21,
+        "banned_until": 1770896089.7148438,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://api.openproxylist.xyz/socks4.txt": {
+        "url": "https://api.openproxylist.xyz/socks4.txt",
+        "total_fetched": 78,
+        "total_working": 0,
+        "total_dead": 86,
+        "banned_until": 1770896089.7953815,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks5&timeout=10000&country=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks5&timeout=10000&country=all",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://www.proxy-list.download/api/v1/get?type=socks5": {
+        "url": "https://www.proxy-list.download/api/v1/get?type=socks5",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
+        "total_fetched": 113,
+        "total_working": 0,
+        "total_dead": 113,
+        "banned_until": 1770896089.7503817,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 15,
+        "banned_until": 1770890655.2664912,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/prxchk/proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/prxchk/proxy-list/main/socks5.txt",
+        "total_fetched": 8,
+        "total_working": 0,
+        "total_dead": 13,
+        "banned_until": 1770896089.727144,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt": {
+        "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 15,
+        "banned_until": 1770899831.5546649,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/UptimerBot/proxy-list/main/proxies/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/rdavydov/proxy-list/main/proxies/socks5.txt",
+        "total_fetched": 85,
+        "total_working": 0,
+        "total_dead": 85,
+        "banned_until": 1770890655.2461233,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks5/data.txt": {
+        "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/protocols/socks5/data.txt",
+        "total_fetched": 19,
+        "total_working": 0,
+        "total_dead": 20,
+        "banned_until": 1770890655.3004549,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks5.txt",
+        "total_fetched": 401,
+        "total_working": 0,
+        "total_dead": 403,
+        "banned_until": 1770890655.2206457,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Volodichev/proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/Volodichev/proxy-list/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ObcbO/getproxy/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/ObcbO/getproxy/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/ErcinDedeworker/proxy/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/casals-ar/proxy-list/main/socks5": {
+        "url": "https://raw.githubusercontent.com/casals-ar/proxy-list/main/socks5",
+        "total_fetched": 984,
+        "total_working": 0,
+        "total_dead": 987,
+        "banned_until": 1770890655.3447962,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/FLAVIOSAMUELVN/Proxy-List/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/FLAVIOSAMUELVN/Proxy-List/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks5.txt",
+        "total_fetched": 118,
+        "total_working": 0,
+        "total_dead": 135,
+        "banned_until": 1770899831.524124,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks5.txt": {
+        "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks5.txt",
+        "total_fetched": 176,
+        "total_working": 0,
+        "total_dead": 178,
+        "banned_until": 1770896089.5719504,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/manuGMG/proxy-365/main/SOCKS5.txt": {
+        "url": "https://raw.githubusercontent.com/manuGMG/proxy-365/main/SOCKS5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies_anonymous/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies_anonymous/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 12,
+        "banned_until": 1770896089.8162036,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/socks5.txt",
+        "total_fetched": 78922,
+        "total_working": 0,
+        "total_dead": 79615,
+        "banned_until": 1770896089.5177355,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/socks5/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/officialputuid/KangProxy/KangProxy/socks5/socks5.txt",
+        "total_fetched": 1081,
+        "total_working": 24,
+        "total_dead": 1306,
+        "banned_until": 1770899831.4777112,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/tuanminpay/live-proxy/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 130,
+        "banned_until": 1770896089.8357456,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/EternityAirConfig/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/EternityAirConfig/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/PawDro/Proxy-List/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/PawDro/Proxy-List/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/caliphdev/Proxy-List/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/s54a/PROXY-LIST/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-list/master/proxies/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/tt-shokan/proxy-list/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/MrLittleX/Proxy-List/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/im-razvan/proxy_list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/im-razvan/proxy_list/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 303,
+        "banned_until": 1770896089.8516145,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/rx443/proxy-list/main/online/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/rx443/proxy-list/main/online/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXY_LIST/master/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/RX4096/proxy-list/main/online/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/mhdirnjbr/Free-Proxy/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt",
+        "total_fetched": 5525,
+        "total_working": 0,
+        "total_dead": 5552,
+        "banned_until": 1770890655.4139926,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/yemixzy/proxy-list/main/proxies/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/SOCKS5.txt": {
+        "url": "https://raw.githubusercontent.com/B4RC0DE-TM/proxy-list/main/SOCKS5.txt",
+        "total_fetched": 86,
+        "total_working": 0,
+        "total_dead": 86,
+        "banned_until": 1770890655.4283085,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/hanwayTech/free-proxy-list/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/NotUnko/autoproxies/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/NotUnko/autoproxies/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/berkay-digital/Proxy-Starter/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-socks5.txt": {
+        "url": "https://raw.githubusercontent.com/roma8ok/proxy-list/main/proxy-list-socks5.txt",
+        "total_fetched": 112,
+        "total_working": 0,
+        "total_dead": 112,
+        "banned_until": 1770890655.4427838,
+        "ban_count": 1,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/socks5/global/socks5_len.txt": {
+        "url": "https://raw.githubusercontent.com/elliottophellia/proxylist/master/results/socks5/global/socks5_len.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks5_proxy.txt": {
+        "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/socks5_proxy.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/socks5.txt": {
+        "url": "https://raw.githubusercontent.com/proxy-nova/proxy-list/main/socks5.txt",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=5000&country=all": {
+        "url": "https://api.proxyscrape.com/v2/?request=displayproxies&protocol=socks5&timeout=5000&country=all",
+        "total_fetched": 0,
+        "total_working": 0,
+        "total_dead": 0,
+        "banned_until": 0.0,
+        "ban_count": 0,
+        "is_permanent": false
+    },
+    "https://api.openproxylist.xyz/socks5.txt": {
+        "url": "https://api.openproxylist.xyz/socks5.txt",
+        "total_fetched": 963,
+        "total_working": 0,
+        "total_dead": 972,
+        "banned_until": 1770896089.7738452,
+        "ban_count": 1,
+        "is_permanent": false
+    }
+}

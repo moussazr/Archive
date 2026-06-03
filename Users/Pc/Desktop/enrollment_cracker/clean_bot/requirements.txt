@@ -1,0 +1,6 @@
+aiohttp
+aiohttp_socks
+psutil
+requests
+urllib3
+python-telegram-bot

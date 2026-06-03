@@ -1,0 +1,66 @@
+============================================================
+       BARIDIMOB INCIDENT RESPONSE LOG - OFFICIAL COPY      
+============================================================
+TIMESTAMP: 2026-02-13 13:15:59 UTC
+ACCOUNT:   628070******3791
+MOBILE:    0793 **** 73
+EVENT ID:  SEC-BRUTE-FORCE-BLOCK-403
+STATUS:    PROTECTION ACTIVE (ACCOUNT LOCKED)
+============================================================
+
+[2026-02-13 13:15:59] [INIT] SYSTEM: Establishing Secure Session...
+[2026-02-13 13:16:00] [OK] Security Token (MB_MODEL) acquired from server.
+[2026-02-13 13:16:00] [INIT] SYSTEM: Initializing Verification Session...
+[2026-02-13 13:16:01] [OK] Session Token Generated. ID: SESSION_OK
+
+--- THREAT SIMULATION LOG START ---
+[2026-02-13 13:16:01] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:01] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:02] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:02] [TRAFFIC] Incoming Request: OTP Verification [******]
+
+============================================================
+FINAL DISPOSITION: THREAT NEGATED.
+The account has been secured according to Baridimob
+User Agreement Section 4.2 (Anti-Fraud Measures).
+============================================================
+============================================================
+       BARIDIMOB INCIDENT RESPONSE LOG - OFFICIAL COPY      
+============================================================
+TIMESTAMP: 2026-02-13 13:16:03 UTC
+ACCOUNT:   628070******9368
+MOBILE:    0554 **** 19
+EVENT ID:  SEC-BRUTE-FORCE-BLOCK-403
+STATUS:    PROTECTION ACTIVE (ACCOUNT LOCKED)
+============================================================
+
+[2026-02-13 13:16:03] [INIT] SYSTEM: Establishing Secure Session...
+[2026-02-13 13:16:04] [OK] Security Token (MB_MODEL) acquired from server.
+[2026-02-13 13:16:04] [INIT] SYSTEM: Initializing Verification Session...
+[2026-02-13 13:16:04] [ERROR] Session Init Failed: {"result":123,"description":"Incorrect information entered"}
+============================================================
+       BARIDIMOB INCIDENT RESPONSE LOG - OFFICIAL COPY      
+============================================================
+TIMESTAMP: 2026-02-13 13:16:04 UTC
+ACCOUNT:   628070******9867
+MOBILE:    0657 **** 58
+EVENT ID:  SEC-BRUTE-FORCE-BLOCK-403
+STATUS:    PROTECTION ACTIVE (ACCOUNT LOCKED)
+============================================================
+
+[2026-02-13 13:16:04] [INIT] SYSTEM: Establishing Secure Session...
+[2026-02-13 13:16:05] [OK] Security Token (MB_MODEL) acquired from server.
+[2026-02-13 13:16:05] [INIT] SYSTEM: Initializing Verification Session...
+[2026-02-13 13:16:05] [OK] Session Token Generated. ID: SESSION_OK
+
+--- THREAT SIMULATION LOG START ---
+[2026-02-13 13:16:05] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:06] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:06] [TRAFFIC] Incoming Request: OTP Verification [******]
+[2026-02-13 13:16:07] [TRAFFIC] Incoming Request: OTP Verification [******]
+
+============================================================
+FINAL DISPOSITION: THREAT NEGATED.
+The account has been secured according to Baridimob
+User Agreement Section 4.2 (Anti-Fraud Measures).
+============================================================

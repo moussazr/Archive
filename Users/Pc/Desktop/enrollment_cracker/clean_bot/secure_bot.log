@@ -1,0 +1,7 @@
+2026-02-11 14:27:26,994 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/getMe "HTTP/1.1 200 OK"
+2026-02-11 14:27:27,196 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/deleteWebhook "HTTP/1.1 200 OK"
+2026-02-11 14:27:27,210 - telegram.ext.Application - INFO - Application started
+2026-02-11 14:27:38,568 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/getUpdates "HTTP/1.1 200 OK"
+2026-02-11 14:27:48,290 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/getUpdates "HTTP/1.1 200 OK"
+2026-02-11 14:27:48,628 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/sendMessage "HTTP/1.1 200 OK"
+2026-02-11 14:27:58,548 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8526355054:AAE7JmzA9o8-x0cSrfAY7HSv2J-1GuRBO5o/getUpdates "HTTP/1.1 200 OK"

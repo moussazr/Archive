@@ -1,0 +1,28 @@
+Log Summary - 2026-02-13 18:28:16
+============================================================
+
+Log Files:
+  - api_responses.log: 2,198 bytes
+  - blacklisted.log: 0 bytes
+  - combined.log: 1,780 bytes
+  - dead.log: 0 bytes
+  - debug.log: 1,643,304 bytes
+  - errors.log: 1,220 bytes
+  - otp_samples.json: 1,907 bytes
+  - proxy_errors.log: 0 bytes
+  - source_stats.json: 2 bytes
+  - stats.log: 1,336 bytes
+  - stdout.log: 136,707 bytes
+  - success.txt: 1,010 bytes
+  - successful_accounts.txt: 242 bytes
+  - summary.txt: 0 bytes
+  - system_info.json: 3,643 bytes
+  - working.log: 0 bytes
+
+============================================================
+
+Line Counts:
+  - stdout.log: 1,066 lines
+  - errors.log: 14 lines
+  - api_responses.log: 2 lines
+  - stats.log: 18 lines
